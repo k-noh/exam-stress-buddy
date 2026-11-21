@@ -1,0 +1,16 @@
+{
+  "model": "ft_strategy",
+  "n": 200,
+  "accuracy": 0.345,
+  "no_tag_rate": 0.0,
+  "predicted_distribution": {
+    "Information": 3,
+    "Others": 38,
+    "Affirmation and Reassurance": 52,
+    "Question": 42,
+    "Providing Suggestions": 57,
+    "Restatement or Paraphrasing": 5,
+    "Self-disclosure": 2,
+    "Reflection of feelings": 1
+  }
+}

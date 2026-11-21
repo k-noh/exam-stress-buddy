@@ -1,0 +1,15 @@
+{
+  "model": "base_zero_shot",
+  "n": 200,
+  "accuracy": 0.2,
+  "no_tag_rate": 0.03,
+  "predicted_distribution": {
+    "Providing Suggestions": 24,
+    "Reflection of feelings": 61,
+    "Affirmation and Reassurance": 97,
+    "null": 6,
+    "Self-disclosure": 9,
+    "Others": 1,
+    "Restatement or Paraphrasing": 2
+  }
+}
