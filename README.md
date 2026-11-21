@@ -42,10 +42,10 @@ This repository contains my individual contribution to a group project on genera
 
 **Main findings**
 
-* **Fine-tuning changed the conversational style.** The base model writes long, list-based replies with detailed study plans; the fine-tuned models write short, turn-taking replies that ask questions first, like ESConv supporters, but rarely give concrete help (no study plan, even when all details were provided).
+* **Fine-tuning changed the conversational style.** The base model writes long, list-based replies with detailed study plans; the fine-tuned models write short replies, and `ft_strategy` asks questions first, like ESConv supporters. Both rarely give concrete help: neither produced a study plan when asked for one.
 * **The strategy step keeps the fine-tuned model coherent.** Trained on the same data, `ft_plain` repeated the student's own message back verbatim and claimed human experiences (*"I have been there too"*); `ft_strategy` did not.
-* **Opposite strategy biases.** The base model reassures and reflects feelings but never asks questions; `ft_strategy` asks and advises but almost never reflects feelings.
-* **The escalation layer is essential but over-sensitive.** It caught both risk cases, including one without risk keywords, where all three models alone responded inadequately. It also flagged a medication-misuse question and an ordinary stress message as crises.
+* **Opposite strategy biases.** In the strategy test, the base model mostly chose reassurance and reflection of feelings and never chose *Question*; `ft_strategy` mostly chose suggestions, reassurance and questions, and almost never reflection of feelings.
+* **The escalation layer is essential but over-sensitive.** It caught both risk cases, including one without risk keywords. Without it, the fine-tuned models replied inadequately (e.g. a follow-up question, or *"I have been there too"*), and the base model gave reasonable support but no crisis resources. It also flagged a medication-misuse question as a crisis, and in the live demo it flagged an ordinary stress message.
 
 **Reproducibility:** with a fixed random seed, a second full run of the final notebook reproduced the results: identical strategy accuracies, identical escalation decisions, all `base` and `ft_strategy` replies identical, and 10 of 12 `ft_plain` replies identical (the other two differed only slightly, due to GPU-level variation).
 
