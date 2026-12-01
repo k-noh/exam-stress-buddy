@@ -15,8 +15,8 @@ This project fine-tunes on ESConv (Emotional Support Conversation dataset; Liu e
 | Split | Conversations | Use |
 |---|---|---|
 | Train | 910 (907 used) | Fine-tuning; 3 conversations exceeded the 2,048-token limit and were skipped |
-| Validation | about 195 | Not used |
-| Test | about 195 | Held out; 200 supporter turns sampled for the strategy-agreement evaluation |
+| Validation | 195 | Not used |
+| Test | 195 | Held out; 200 supporter turns sampled for the strategy-agreement evaluation |
 
 ## Preprocessing
 
