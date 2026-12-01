@@ -5,7 +5,7 @@ This project fine-tunes on ESConv (Emotional Support Conversation dataset; Liu e
 ## About ESConv
 
 * 1,300 English conversations between a help-seeker and a supporter.
-* Supporters were crowdworkers trained with the ESConv framework, adapted from Hill's Helping Skills not professional counsellors.
+* Supporters were crowdworkers, not professional counsellors, trained with the ESConv framework (adapted from Hill's Helping Skills).
 * Every supporter reply is labelled with one of eight support strategies (see `strategies.json`).
 * Each conversation also records the seeker's emotion and problem type. Most problems are not about exams (e.g. job crisis, breakups), with a smaller share about academic pressure.
 * Licence: CC BY-NC 4.0 (non-commercial use).
