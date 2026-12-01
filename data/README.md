@@ -1,10 +1,10 @@
 # Data
 
-This project fine-tunes on **ESConv** (Emotional Support Conversation dataset; Liu et al., 2021). The dataset is **not stored in this repository**: the notebook downloads it automatically from the Hugging Face Hub ([thu-coai/esconv](https://huggingface.co/datasets/thu-coai/esconv)).
+This project fine-tunes on **ESConv** (Emotional Support Conversation dataset; Liu et al., 2021). The dataset is not stored in this repository: the notebook downloads it automatically from the Hugging Face Hub ([thu-coai/esconv](https://huggingface.co/datasets/thu-coai/esconv)).
 
 ## About ESConv
 
-* About 1,300 English conversations between a **help-seeker** and a **supporter**.
+* 1,300 English conversations between a **help-seeker** and a **supporter**.
 * Supporters were crowdworkers trained in Hill's Helping Skills framework, not professional counsellors.
 * Every supporter reply is labelled with one of **eight support strategies** (see `strategies.json`).
 * Each conversation also records the seeker's emotion and problem type. Most problems are not about exams (e.g. job crisis, breakups), with a smaller share about academic pressure.
