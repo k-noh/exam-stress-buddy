@@ -1,0 +1,13 @@
+{
+  "description": "The eight support strategies used to label supporter replies in ESConv, based on Hill's Helping Skills framework. The example sentences are illustrative and not taken from the dataset.",
+  "strategies": [
+    {"name": "Question", "stage": "exploration", "description": "Asks for more information to understand the problem.", "example": "Which exam are you most worried about?"},
+    {"name": "Restatement or Paraphrasing", "stage": "exploration", "description": "Repeats what the person said in other words to show understanding.", "example": "So you feel you've studied but can't remember anything."},
+    {"name": "Reflection of feelings", "stage": "exploration", "description": "Names and acknowledges the person's emotions.", "example": "It sounds like you're feeling really overwhelmed."},
+    {"name": "Self-disclosure", "stage": "comforting", "description": "Shares a similar experience of one's own.", "example": "I've also felt panicked before a big exam."},
+    {"name": "Affirmation and Reassurance", "stage": "comforting", "description": "Encourages and affirms the person's strengths.", "example": "You've already put in the work; that counts."},
+    {"name": "Providing Suggestions", "stage": "action", "description": "Offers concrete ideas for what to do.", "example": "Try reviewing one topic for 20 minutes, then take a break."},
+    {"name": "Information", "stage": "action", "description": "Gives useful facts or explanations.", "example": "Sleep helps your brain consolidate what you've learned."},
+    {"name": "Others", "stage": "other", "description": "Greetings, small talk and anything that does not fit the other categories.", "example": "Hi, nice to meet you."}
+  ]
+}

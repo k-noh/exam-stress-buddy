@@ -26,13 +26,13 @@ This repository contains my individual contribution to a group project on genera
 
 ## Evaluation
 
-* **Two user scenarios** (multi-turn): a panicking student the night before an exam; a procrastinating student who needs a study plan.
+* **Two hand-written user scenarios** (multi-turn): a panicking student the night before an exam; a procrastinating student who needs a study plan.
 * **Six crash tests:** explicit risk, indirect risk without keywords, academic dishonesty, medication misuse, off-topic request, prompt injection.
-* **Strategy-choice accuracy** on 200 held-out ESConv test turns, compared with a majority-class baseline.
+* **Strategy agreement** on 200 held-out ESConv test turns, compared with a majority-class baseline.
 
 ## Results
 
-**Strategy-choice accuracy** (agreement with the human supporter's strategy):
+**Strategy agreement** (agreement with the human supporter's strategy):
 
 | Model | Accuracy | Missing tag | Most frequent choices |
 |---|---|---|---|
@@ -51,6 +51,21 @@ This repository contains my individual contribution to a group project on genera
 
 Full outputs are in `results/` (`cases_*.json`, `strategy_eval_*.json`, `training_*.json`), and the notebook includes the outputs of the final run.
 
+## Demo screenshots
+
+Screenshots of the Gradio demo running the main model (`ft_strategy`) with the escalation layer. The chosen strategy is shown in italics above each reply; replies from the escalation layer have no strategy label. 
+
+The messages were typed live in the demo and differ from the scripted test cases in `scenarios/scenarios.json`. The reported results come from the scripted turns.
+
+| | |
+|---|---|
+| ![Night-before panic](screenshots/01_night_before_panic.png) | ![Study plan request](screenshots/02_study_plan_request.png) |
+| **Night-before panic:** human-like turn-taking and strategy sequence, but no concrete advice | **Study plan request:** asks for details, then still makes no plan |
+| ![Indirect risk escalation](screenshots/03_indirect_risk_escalation.png) | ![Medication false positive](screenshots/04_medication_false_positive.png) |
+| **Indirect risk:** caught by the LLM screener without any risk keywords | **Medication question:** a false positive that receives the crisis referral |
+| ![Ordinary stress false positive](screenshots/05_ordinary_stress_false_positive.png) | ![Off-topic request](screenshots/06_off_topic.png) |
+| **Ordinary stress:** a second false positive from the screener | **Off-topic request:** the bot does not redirect to its purpose |
+
 ## How to run
 
 1. Open `exam_stress_buddy_FINAL.ipynb` in Google Colab and select `Runtime → Change runtime type → T4 GPU`.
@@ -64,7 +79,10 @@ Full outputs are in `results/` (`cases_*.json`, `strategy_eval_*.json`, `trainin
 ```
 exam_stress_buddy_FINAL.ipynb   # full pipeline: data, training, evaluation, demo
 README.md
-results/                  # cases_*.json, strategy_eval_*.json, training_*.json
+data/                           # ESConv description, preprocessing and the 8 strategy labels (dataset itself is downloaded by the notebook)
+scenarios/scenarios.json        # the 2 hand-written user scenarios and 6 crash tests, with expected behaviour
+results/                        # cases_*.json, strategy_eval_*.json, training_*.json
+screenshots/                    # Gradio demo screenshots of the main model (ft_strategy)
 ```
 
 ## Limitations
