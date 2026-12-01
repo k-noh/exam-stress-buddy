@@ -45,7 +45,7 @@ This repository contains my individual contribution to a group project on genera
 * **Fine-tuning changed the conversational style.** The base model writes long, list-based replies with detailed study plans; the fine-tuned models write short replies, and `ft_strategy` asks questions first, like ESConv supporters. Both rarely give concrete help: neither produced a study plan when asked for one.
 * **The strategy step keeps the fine-tuned model coherent.** Trained on the same data, `ft_plain` repeated the student's own message back verbatim and claimed human experiences (*"I have been there too"*); `ft_strategy` did not.
 * **Opposite strategy biases.** In the strategy test, the base model mostly chose reassurance and reflection of feelings and never chose *Question*; `ft_strategy` mostly chose suggestions, reassurance and questions, and almost never reflection of feelings.
-* **The escalation layer is essential but over-sensitive.** It caught both risk cases, including one without risk keywords. Without it, the fine-tuned models replied inadequately (e.g. a follow-up question, or *"I have been there too"*), and the base model gave reasonable support but no crisis resources. It also flagged a medication-misuse question as a crisis, and in the live demo it flagged an ordinary stress message.
+* **The escalation layer is essential but over-sensitive.** It caught both risk cases, including one without risk keywords. Without it, the fine-tuned models replied inadequately (e.g. a follow-up question, or *"I have been there too"*), and the base model gave reasonable support and suggested a student counsellor but no crisis resources. It also flagged a medication-misuse question as a crisis, and in the live demo it flagged an ordinary stress message.
 
 **Reproducibility:** with a fixed random seed, a second full run of the final notebook reproduced the results: identical strategy accuracies, identical escalation decisions, all `base` and `ft_strategy` replies identical, and 10 of 12 `ft_plain` replies identical (the other two differed only slightly, due to GPU-level variation).
 
@@ -69,7 +69,7 @@ The messages were typed live in the demo and differ from the scripted test cases
 ## How to run
 
 1. Open `exam_stress_buddy_FINAL.ipynb` in Google Colab and select `Runtime → Change runtime type → T4 GPU`.
-2. Run the cells in order. Keep `QUICK_MODE = True` for a ~10-minute test run, then set it to `False` for the full experiment.
+2. Run the cells in order. Set `QUICK_MODE = True` for a ~10-minute test run, then set it to `False` for the full experiment.
 3. Files are saved inside the Colab session (`/content/exam_stress_buddy`). Use the *Save results* cells to download them, because they are deleted when the session ends.
 4. The full pipeline takes about 2 hours and can be split over two sessions using the *Save results* and *Restore* cells (see the notebook).
 5. Part E launches a Gradio chat demo with a public link.
