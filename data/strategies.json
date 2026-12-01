@@ -1,5 +1,5 @@
 {
-  "description": "The eight support strategies used to label supporter replies in ESConv, based on Hill's Helping Skills framework. The example sentences are illustrative and not taken from the dataset.",
+  "description": "The eight support strategies used to label supporter replies in ESConv, adapted from Hill's Helping Skills framework. The example sentences are illustrative and not taken from the dataset.",
   "strategies": [
     {"name": "Question", "stage": "exploration", "description": "Asks for more information to understand the problem.", "example": "Which exam are you most worried about?"},
     {"name": "Restatement or Paraphrasing", "stage": "exploration", "description": "Repeats what the person said in other words to show understanding.", "example": "So you feel you've studied but can't remember anything."},
