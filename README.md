@@ -91,7 +91,11 @@ screenshots/                    # Gradio demo screenshots of the main model (ft_
 * ESConv supporters are trained crowdworkers, not professional counsellors, and the strategy labels are noisy.
 * Evaluation uses a small set of scenarios and crash tests and no human rating.
 * The escalation layer gives one referral message for every risk type and produces false positives. This is a research prototype, not a clinical tool.
-* Since strategy tags add tokens, the training data was packed differently: `ft_strategy` received 53 optimizer steps vs 44 for `ft_plain`, so differences between them are not due to the strategy step alone. Results come from one run with one sampled reply per turn.  
+* Since strategy tags add tokens, the training data was packed differently: `ft_strategy` received 53 optimizer steps vs 44 for `ft_plain`, so differences between them are not due to the strategy step alone. Results come from one run with one sampled reply per turn.
+
+## Statement on use of AI tools 
+
+* I used Claude as a coding assistant to help me write the code. The research, design decisions, approach, testing and all written aspects of this project (README's, abstract etc) are my own work.
 
 ## Data licence
 
